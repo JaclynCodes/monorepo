@@ -42,7 +42,7 @@ llama-index-readers-llama-parse==0.1.4
 llama-parse==0.4.4
 llamaindex-py-client==0.1.19
 MarkupSafe==2.1.5
-marshmallow==3.21.2
+marshmallow==3.26.2
 minijinja==2.0.1
 mpmath==1.3.0
 multidict==6.0.5
