@@ -102,7 +102,7 @@
     "@types/react-dom": "^19",
     "@types/three": "^0.173.0",
     "copy-webpack-plugin": "^12.0.2",
-    "eslint": "7",
+    "eslint": "9",
     "eslint-config-next": "^13.2.4",
     "eslint-import-resolver-typescript": "^2.5.0",
     "raw-loader": "^4.0.2",
